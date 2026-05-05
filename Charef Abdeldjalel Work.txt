@@ -1,0 +1,5 @@
+We first apply Linear Regression to model the relationship between wind speed and power.
+
+Then, we use KNN regression to better capture the non-linear behavior of the data.
+
+KNN provides a more flexible model compared to Linear Regression.
